@@ -72,3 +72,5 @@ Lorem Ipsum is versatile and can be applied in a variety of contexts, depending 
 In all of these scenarios, Lorem Ipsum allows designers, developers, and other stakeholders to preview how the final content will fit and appear, giving them the opportunity to refine the visual aspects of the layout before the real text is inserted.
 
 By using this “dummy” text, teams can ensure that the structure is visually appealing, the content areas are appropriately sized, and that the overall design will work well once the actual content is ready.
+
+Source: https://blog.lipsumhub.com/example-of-lorem-ipsum-text/
